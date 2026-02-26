@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #a87328;
+    padding: 20px;
+}
+
+.logo img {
+    width: 90px;
+}
+
+.create {
+    margin-top: 100px;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.creation {
+    color: #a87328;
+}
+
+.headertext {
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.studio {
+    color: #a87328;
+}
+
+.headerlinkdiscord {
+    margin-left: auto;
+    margin-right: 30px;
+}
+
+.headerlinkdiscord a {
+    display: inline-flex;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #111111;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #f2f2f2;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.headerlinkdiscord a:hover {
+    background: #111111;
+    color: #ffffff;
+}
+
+footer {
+    border-top: 1px solid #a87328;
+    margin-top: 100px;
+    padding: 30px 20px;
+    background: #0f0f0f;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.footer-content p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #888888;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-links a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.footer-links a:hover {
+    background: #a87328;
+    color: #ffffff;
+}
