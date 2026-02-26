@@ -1,21 +1,20 @@
 package main
 
 import (
-	"html/template"
 	"net/http"
+	"path/filepath"
+	"runtime"
 )
 
-func MainHandler(w http.ResponseWriter, r *http.Request) {
-	tmpl, err := template.ParseFiles("index.html")
-	if err != nil {
-		return
-	}
-	tmpl.Execute(w, nil)
-}
-
 func main() {
-	http.Handle("/src/", http.StripPrefix("/src/", http.FileServer(http.Dir("src"))))
-	http.HandleFunc("/", MainHandler)
+	root := "."
+	_, filename, _, ok := runtime.Caller(0)
+	if ok {
+		root = filepath.Dir(filename)
+	}
+
+	fs := http.FileServer(http.Dir(root))
+	http.Handle("/", fs)
 	println("Serveur démarré sur http://localhost:8080")
 	http.ListenAndServe(":8080", nil)
 }
